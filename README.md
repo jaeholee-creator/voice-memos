@@ -8,7 +8,14 @@ A sample web app that lets you record voice memos. It uses ES6 classes (via Babe
 
 ## Running application locally
 
-1. Clone the project.
+
+1. Clone your fork. Replace `YOUR-USERNAME` with your GitHub username.
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/voice-memos.git
+      cd voice-memos
+   ```
+
 
 2. Install the [Google App Engine SDK For Python](https://cloud.google.com/appengine/downloads#Google_App_Engine_SDK_for_Python).
 
